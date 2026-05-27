@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bodega July</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <h1>Bodega July</h1>
+        </div>
+
+
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Productos</a></li>
+            <li><a href="#">Promociones</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="/login" class="btn-login">Iniciar Sesión</a></li>
+        </ul>
+
+    </nav>
+
+  
+    <section id="hero">
+
+        <div class="hero-contenido">
+
+            <h1>¡TODO LO QUE NECESITAS<br> A UN CLICK!</h1>
+
+            <p>
+                Encuentra productos de calidad al mejor precio.
+            </p>
+
+            <button>COMPRAR AHORA</button>
+
+        </div>
+
+    </section>
+
+
+    <section id="productos">
+
+        <h2>Nuestros Productos</h2>
+
+        <div class="productos-container">
+
+            <div class="card">
+
+                <img src="{{ url_for('static', filename='img/Gaseosa.jpg') }}">
+
+                <h3>Gaseosas</h3>
+
+                <p>
+                    Bebidas frías para toda ocasión.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="{{ url_for('static', filename='img/Snacks.jpg') }}">
+
+                <h3>Snacks</h3>
+
+                <p>
+                    Piqueos y golosinas favoritas.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="{{ url_for('static', filename='img/Abarrotes.jpeg') }}">
+
+                <h3>Abarrotes</h3>
+
+                <p>
+                    Productos esenciales para el hogar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Bodega July</p>
+
+    </footer>
+
+</body>
+</html>
